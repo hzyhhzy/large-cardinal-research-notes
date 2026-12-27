@@ -1,0 +1,15 @@
+# Simultaneous club quotients and complete measures
+
+> Working draft · [Series index](../README.md) · [Results and scope](../../README.md)
+
+Work in $M=L(V_{\lambda+1})$ as in 02. Let $\chi<\lambda$ be infinite, $\nu=\lambda^+$, and put $S=S^\nu_\omega$. Take $Y$ to be all subsets of $S$ of cardinality at most $\chi$. Declare a family null if it misses $Y_D=\{x\in Y:x\subseteq D\}$ for a club $D\subseteq\nu$. Constants such as the empty set are harmless. For nontrivial measures one can instead require $|x|=\chi$. Write $Q$ for the Boolean quotient.
+
+**Claim.** For every finite shift $j_n$ with $\kappa_n>\chi$, $Q$ is well orderable in $M$ of cardinality strictly below $\kappa_n$. Modulo the ideal it is a power set of fewer than $\kappa_n$ atoms. Each atom induces a $\nu$-complete ultrafilter containing all $Y_D$.
+
+Indeed $j_n$ fixes the domain and the ideal as objects. Its restriction to $\nu$ belongs to $M$ by the well-order coding in [06](../../main/06-stationary-at-the-limit.md) for a finite shift. The club of limit closure points consists on $S$ of fixed ordinals. Hence every $x$ supported there is fixed, by an enumeration of length at most $\chi$. Thus $j_n(A)$ agrees with $A$ on that club for every family $A\in M$. In particular $j_n$ fixes every element of $Q$.
+
+An injection $f:\kappa_n\to Q$ would give $b=j_n(f)(\kappa_n)$ fixed by $j_n$. Since $b$ belongs to the image of $j_n(f)$, elementarity puts it in the image of $f$, contradicting injectivity after applying $j_n$. By $\mathrm{DC}_\lambda$ failure to inject $\kappa_n$ means some partial injective enumeration of length $<\kappa_n$ exhausts $Q$.
+
+Choose a representative for each class, using the same choice bound. The ideal is closed under unions indexed by any ordinal below $\nu$, by choosing clubs and intersecting them. For any nonzero class choose a point in its representative avoiding every null representative and all errors in the Boolean truth tables for the chosen representatives. There are fewer than $\kappa_n$ such errors. Intersect all representatives containing the point and complements of those omitting it. To see that the resulting cell can be made positive, note that the number of binary membership patterns is $<\kappa_n$ by inaccessibility (the low power sets have their ambient well orders in $M$). The positive representative cannot be covered by that many null cells. A positive cell decides every class and hence gives an atom below the prescribed class. Completeness for these small unions identifies the quotient with the full power set of its atoms. The filter of classes containing one atom pulls back to a $\nu$-complete ultrafilter, as claimed.
+
+This deals with arbitrary relations of bounded arity on a common club, not just single-coordinate stationarity. It does not imply homogeneity on every tuple. For instance there are already different order types on countably infinite subsets of any club in $S$ in the sense of intersecting $S$ with a club of $\nu$. Neither a contradiction nor novelty relative to the literature is claimed.
